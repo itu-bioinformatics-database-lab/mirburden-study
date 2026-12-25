@@ -2,7 +2,7 @@
 
 This repository holds the code that produced every number, figure and table of:
 
-> Kara K, Cakmak A. **miRBurden: personalized microRNA pathway burden scoring.**.
+> Kara K, Cakmak A. **miRBurden: personalized microRNA pathway burden scoring.**
 
 It starts from the public and controlled-access cohort data and ends with the manuscript's figures and tables. On the way, it checks itself against the published numbers.
 

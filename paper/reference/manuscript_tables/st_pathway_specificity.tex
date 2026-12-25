@@ -1,0 +1,35 @@
+\footnotesize
+\begin{longtable}{@{}llrrcp{4.4cm}@{}}
+\caption{\textbf{Pathway associations found with real target maps are rarely specific to the real map.} For each pathway, the association of its score with the outcome (partial $z$ adjusted for clinical covariates) was combined over the cohorts of a group (weights $\sqrt{n}$). Associated: FDR $<$ 5\%. Map-specific: the combined association lies outside the distribution obtained with 100--500 degree-preserving rewired maps (FDR $<$ 5\%). Thousands of pathways are associated with each outcome, but almost none more strongly than expected from a target map of the same shape. Last column (ROSMAP only): pathways significant in the same direction in both ROSMAP cohorts, with the real map and on average with rewired maps; only the Recon3D configuration chosen on ROSMAP NanoString replicated more pathways than rewired maps.}\label{stab:pathspec}\\
+\toprule
+\textbf{Outcome (cohorts)} & \textbf{Collection} & \textbf{Pathways} & \textbf{Associated} & \textbf{Associated and map-specific} & \textbf{Replicated in both ROSMAP cohorts: real vs rewired maps} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Outcome (cohorts)} & \textbf{Collection} & \textbf{Pathways} & \textbf{Associated} & \textbf{Associated and map-specific} & \textbf{Replicated in both ROSMAP cohorts: real vs rewired maps} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+AD vs NCI, ROSMAP brain (2) & Recon3D & 70 & 37 & 3 & 16 vs 8.6 (\textit{P} = 0.036) \\
+ & Recon3D (TargetScan) & 64 & 9 & 1 & 1 vs 3.8 (\textit{P} = 0.974) \\
+ & KEGG & 340 & 159 & 3 & 58 vs 60.3 (\textit{P} = 0.509) \\
+ & GO BP & 3,495 & 1,445 & 0 & 523 vs 551.8 (\textit{P} = 0.693) \\
+Pathological AD, ROSMAP brain (2) & Recon3D & 70 & 28 & 3 & 11 vs 5.0 (\textit{P} = 0.028) \\
+ & Recon3D (TargetScan) & 64 & 3 & 1 & 1 vs 1.9 (\textit{P} = 0.864) \\
+ & KEGG & 340 & 157 & 4 & 34 vs 43.7 (\textit{P} = 0.659) \\
+ & GO BP & 3,495 & 1,282 & 1 & 312 vs 365.6 (\textit{P} = 0.931) \\
+Last MMSE, ROSMAP brain (2) & Recon3D & 70 & 40 & 4 & 23 vs 11.2 (\textit{P} = 0.004) \\
+ & Recon3D (TargetScan) & 64 & 14 & 1 & 2 vs 4.5 (\textit{P} = 0.942) \\
+ & KEGG & 340 & 233 & 3 & 77 vs 94.9 (\textit{P} = 0.717) \\
+ & GO BP & 3,495 & 1,912 & 2 & 755 vs 776.4 (\textit{P} = 0.614) \\
+Late stage, TCGA tumours (22) & Recon3D & 71 & 36 & 0 & -- \\
+ & Recon3D (TargetScan) & 68 & 37 & 0 & -- \\
+ & KEGG & 340 & 116 & 0 & -- \\
+ & GO BP & 3,501 & 1,270 & 0 & -- \\
+Tumour vs normal, TCGA (12) & Recon3D & 71 & 67 & 0 & -- \\
+ & Recon3D (TargetScan) & 68 & 65 & 0 & -- \\
+ & KEGG & 340 & 321 & 0 & -- \\
+ & GO BP & 3,501 & 3,261 & 0 & -- \\
+\end{longtable}
+\normalsize

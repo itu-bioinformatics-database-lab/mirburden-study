@@ -1,0 +1,22 @@
+\scriptsize
+\begin{longtable}{lp{7cm}lr}
+\caption{\textbf{Gene weights.} How much each gene counts in a pathway score. The last column gives the number of genes with a non-zero weight for the AD and dementia cohorts; CRISPRbrain screens were available for these three cohorts only.}\label{stab:weights}\\
+\toprule
+\textbf{Weight} & \textbf{Source} & \textbf{Cohorts} & \textbf{Genes (dementia)} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Weight} & \textbf{Source} & \textbf{Cohorts} & \textbf{Genes (dementia)} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Uniform & All genes weighted 1 & All & 16,013 \\
+LoF constraint & gnomAD LOEUF, transformed so that constrained genes weigh more & All & 14,760 \\
+CRISPR survival / dependency & CRISPRbrain neuronal survival (dementia); DepMap lineage dependency (cancer) & All & 14,613 \\
+CRISPRbrain oxidative stress & Survival of glutamatergic neurons without antioxidants (CRISPRi) & Dementia & 14,615 \\
+CRISPRbrain lysosomal failure & Survival of PSAP-knockout glutamatergic neurons (CRISPRi) & Dementia & 14,613 \\
+CRISPRbrain lysosomal + oxidative & PSAP knockout without antioxidants (CRISPRi) & Dementia & 14,613 \\
+Disease-gene prior & Curated disease-gene lists of the cohort's disease & All & 2,139 \\
+\end{longtable}
+\normalsize

@@ -1,0 +1,96 @@
+\scriptsize
+\begin{longtable}{llp{6.6cm}rr}
+\caption{\textbf{A single recipe chosen on other cohorts and applied unchanged.} For each held-out cohort, the configuration with the largest mean gain over miRNA ridge in all other cohorts (rows ``Other cohorts'') or in the other cohorts of its family (``Same family''); cohorts sharing people or controls were excluded together. Gain in training cohorts: the mean gain that made the recipe win; Gain in held-out cohort: what it achieved when applied unchanged. The gains seen in the training cohorts did not carry over.}\label{stab:recipes}\\
+\toprule
+\textbf{Held-out cohort} & \textbf{Learned on} & \textbf{Recipe} & \textbf{Gain in training cohorts} & \textbf{Gain in held-out cohort} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Held-out cohort} & \textbf{Learned on} & \textbf{Recipe} & \textbf{Gain in training cohorts} & \textbf{Gain in held-out cohort} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+ROSMAP NanoString & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.003 & +0.020 \\
+ROSMAP sequencing & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.003 & +0.012 \\
+Dementia serum & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.001 & $-$0.031 \\
+Serum lung & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.000 & $-$0.080 \\
+ & Same family & miRTarBase current, strong evidence, $\alpha$ 1, GO biological process, Uniform, SUM & +0.022 & $-$0.022 \\
+Serum gastric & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.015 \\
+ & Same family & miRTarBase current, strong evidence, $\alpha$ 1, GO biological process, Uniform, SUM & +0.021 & $-$0.008 \\
+Serum colorectal & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.012 \\
+ & Same family & qPCR only, $\alpha$ 1, GO biological process, LoF constraint (LOEUF), SUM & +0.022 & $-$0.013 \\
+Serum prostate & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.003 & +0.018 \\
+ & Same family & TarBase v9, all, $\alpha$ 1, KEGG, Uniform, SUM & +0.017 & +0.005 \\
+Serum pancreatic & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.026 \\
+ & Same family & qPCR only, $\alpha$ 1, GO biological process, LoF constraint (LOEUF), SUM & +0.022 & $-$0.008 \\
+Serum esophageal & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.002 & +0.002 \\
+ & Same family & qPCR only, $\alpha$ 1, GO biological process, LoF constraint (LOEUF), SUM & +0.021 & $-$0.001 \\
+Serum breast & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.002 & +0.000 \\
+ & Same family & miRTarBase current, strong evidence, $\alpha$ 1, GO biological process, Uniform, SUM & +0.018 & +0.028 \\
+Serum ovarian & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.003 & +0.017 \\
+ & Same family & qPCR only, $\alpha$ 1, GO biological process, LoF constraint (LOEUF), SUM & +0.017 & +0.045 \\
+Serum hepatocellular & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.003 & +0.050 \\
+ & Same family & qPCR only, $\alpha$ 1, GO biological process, LoF constraint (LOEUF), SUM & +0.016 & +0.056 \\
+Serum sarcoma & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.007 \\
+ & Same family & miRTarBase current, strong evidence, $\alpha$ 0.5, GO biological process, LoF constraint (LOEUF), SUM & +0.019 & +0.001 \\
+Serum biliary & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.012 \\
+ & Same family & qPCR only, $\alpha$ 1, GO biological process, LoF constraint (LOEUF), SUM & +0.021 & +0.004 \\
+Serum bladder & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.001 & $-$0.062 \\
+ & Same family & qPCR only, $\alpha$ 1, GO biological process, LoF constraint (LOEUF), SUM & +0.021 & $-$0.003 \\
+TCGA BRCA & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.024 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.014 & $-$0.023 \\
+TCGA UCEC & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.029 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.013 & +0.012 \\
+TCGA HNSC & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & +0.000 & $-$0.095 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.013 & $-$0.007 \\
+TCGA THCA & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.005 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.014 & $-$0.015 \\
+TCGA LUAD & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.001 & $-$0.044 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.013 & $-$0.002 \\
+TCGA KIRC & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.020 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.015 & $-$0.057 \\
+TCGA OV & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.005 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.014 & $-$0.020 \\
+TCGA LUSC & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.026 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.014 & $-$0.021 \\
+TCGA BLCA & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.001 & $-$0.045 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.013 & $-$0.003 \\
+TCGA STAD & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.001 & $-$0.035 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.013 & +0.008 \\
+TCGA COAD & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.003 & +0.016 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.013 & $-$0.007 \\
+TCGA LIHC & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.002 & +0.013 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.012 & +0.021 \\
+TCGA CESC & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.019 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.014 & $-$0.032 \\
+TCGA KIRP & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.007 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.016 & $-$0.071 \\
+TCGA PRAD & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.008 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.016 & $-$0.075 \\
+TCGA ESCA & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.001 & $-$0.033 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.013 & +0.007 \\
+TCGA LGG & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.003 & +0.019 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.014 & $-$0.022 \\
+TCGA PAAD & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.002 & +0.010 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.012 & +0.023 \\
+TCGA READ & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.004 & +0.066 \\
+ & Same family & miRTarBase v10, strong evidence, $\alpha$ 0, KEGG, CRISPR survival / dependency, PLAGE & +0.010 & $-$0.017 \\
+TCGA SARC & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.002 & $-$0.002 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.013 & +0.000 \\
+TCGA THYM & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.004 & +0.079 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.011 & +0.051 \\
+TCGA SKCM & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.006 & +0.151 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.008 & +0.132 \\
+TCGA MESO & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & +0.000 & $-$0.106 \\
+ & Same family & miRTarBase current, strong evidence, $\alpha$ 0, GO biological process, CRISPR survival / dependency, ZSUM & +0.014 & $-$0.089 \\
+TCGA TGCT & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & $-$0.005 & +0.122 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.009 & +0.108 \\
+TCGA UVM & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & +0.002 & $-$0.156 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.015 & $-$0.062 \\
+TCGA ACC & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO biological process, CRISPR survival / dependency, LOGSUM & +0.001 & $-$0.131 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.015 & $-$0.045 \\
+TCGA KICH & Other cohorts & miRTarBase v10, all, $\alpha$ 1, GO molecular function, CRISPR survival / dependency, LOGSUM & $-$0.003 & +0.046 \\
+ & Same family & Western blot only, $\alpha$ 0, GO cellular component, Uniform, ZIDF & +0.009 & +0.095 \\
+\end{longtable}
+\normalsize

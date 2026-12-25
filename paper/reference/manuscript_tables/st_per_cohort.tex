@@ -1,0 +1,57 @@
+\scriptsize
+\begin{longtable}{lrrrrrrrrr}
+\caption{\textbf{Out-of-fold AUC of every miRNA and miRBurden model in every cohort.} miRNA ridge: ridge regression on log miRNA levels (the reference); miRNA ensemble: non-negative stacking of five miRNA-level ridge models; Selected: the miRBurden configuration with the lowest training error, chosen inside each training fold; Top-10: average of the ten configurations with the lowest training error; Ensemble: the miRBurden ensemble; Ens. + miRNA: ensemble whose library also contained the miRNA models; Best (after fact): the configuration with the highest out-of-fold AUC in the cohort, an optimistic upper reference that was not chosen honestly; Configs: configurations evaluated; \% > ridge: share of configurations with a higher AUC than miRNA ridge.}\label{stab:percohort}\\
+\toprule
+\textbf{Cohort} & \textbf{miRNA ridge} & \textbf{miRNA ensemble} & \textbf{Selected} & \textbf{Top-10} & \textbf{Ensemble} & \textbf{Ens. + miRNA} & \textbf{Best (after fact)} & \textbf{Configs} & \textbf{\% > ridge} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Cohort} & \textbf{miRNA ridge} & \textbf{miRNA ensemble} & \textbf{Selected} & \textbf{Top-10} & \textbf{Ensemble} & \textbf{Ens. + miRNA} & \textbf{Best (after fact)} & \textbf{Configs} & \textbf{\% > ridge} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+ROSMAP NanoString & 0.819 & 0.833 & 0.821 & 0.832 & 0.827 & 0.828 & 0.853 & 9,105 & 33 \\
+ROSMAP sequencing & 0.760 & 0.764 & 0.777 & 0.767 & 0.754 & 0.754 & 0.797 & 9,105 & 11 \\
+Dementia serum & 0.862 & 0.860 & 0.835 & 0.844 & 0.851 & 0.858 & 0.844 & 9,105 & 0 \\
+Serum lung & 0.712 & 0.692 & 0.740 & 0.702 & 0.703 & 0.703 & 0.743 & 5,205 & 1 \\
+Serum gastric & 0.493 & 0.520 & 0.496 & 0.499 & 0.512 & 0.512 & 0.550 & 5,190 & 22 \\
+Serum colorectal & 0.852 & 0.856 & 0.848 & 0.851 & 0.854 & 0.856 & 0.854 & 5,190 & 0 \\
+Serum prostate & 0.532 & 0.539 & 0.553 & 0.558 & 0.568 & 0.568 & 0.613 & 5,190 & 22 \\
+Serum pancreatic & 0.816 & 0.834 & 0.807 & 0.821 & 0.826 & 0.827 & 0.828 & 5,190 & 1 \\
+Serum esophageal & 0.679 & 0.674 & 0.683 & 0.691 & 0.691 & 0.691 & 0.719 & 5,190 & 7 \\
+Serum breast & 0.836 & 0.809 & 0.849 & 0.831 & 0.844 & 0.844 & 0.904 & 5,205 & 85 \\
+Serum ovarian & 0.661 & 0.714 & 0.679 & 0.696 & 0.732 & 0.732 & 0.734 & 5,190 & 29 \\
+Serum hepatocellular & 0.661 & 0.738 & 0.700 & 0.725 & 0.720 & 0.720 & 0.755 & 5,190 & 26 \\
+Serum sarcoma & 0.570 & 0.586 & 0.622 & 0.637 & 0.627 & 0.627 & 0.689 & 5,190 & 16 \\
+Serum biliary & 0.794 & 0.795 & 0.782 & 0.789 & 0.787 & 0.787 & 0.827 & 5,175 & 4 \\
+Serum bladder & 0.584 & 0.572 & 0.570 & 0.586 & 0.585 & 0.585 & 0.675 & 5,190 & 13 \\
+TCGA BRCA & 0.601 & 0.599 & 0.565 & 0.588 & 0.601 & 0.601 & 0.619 & 5,205 & 1 \\
+TCGA UCEC & 0.693 & 0.703 & 0.658 & 0.686 & 0.684 & 0.684 & 0.723 & 5,175 & 9 \\
+TCGA HNSC & 0.660 & 0.645 & 0.629 & 0.644 & 0.654 & 0.654 & 0.689 & 5,190 & 2 \\
+TCGA THCA & 0.726 & 0.726 & 0.719 & 0.730 & 0.740 & 0.740 & 0.756 & 5,055 & 4 \\
+TCGA LUAD & 0.635 & 0.634 & 0.601 & 0.619 & 0.621 & 0.621 & 0.671 & 5,190 & 3 \\
+TCGA KIRC & 0.759 & 0.767 & 0.755 & 0.772 & 0.762 & 0.762 & 0.788 & 5,190 & 4 \\
+TCGA OV & 0.656 & 0.655 & 0.591 & 0.653 & 0.593 & 0.593 & 0.757 & 5,190 & 40 \\
+TCGA LUSC & 0.431 & 0.455 & 0.518 & 0.483 & 0.528 & 0.528 & 0.588 & 5,190 & 6 \\
+TCGA BLCA & 0.744 & 0.745 & 0.718 & 0.726 & 0.742 & 0.742 & 0.770 & 5,190 & 2 \\
+TCGA STAD & 0.560 & 0.542 & 0.526 & 0.589 & 0.558 & 0.558 & 0.628 & 5,190 & 7 \\
+TCGA COAD & 0.648 & 0.654 & 0.602 & 0.625 & 0.652 & 0.652 & 0.706 & 5,190 & 7 \\
+TCGA LIHC & 0.619 & 0.657 & 0.638 & 0.654 & 0.628 & 0.629 & 0.697 & 5,190 & 34 \\
+TCGA CESC & 0.644 & 0.631 & 0.596 & 0.601 & 0.653 & 0.653 & 0.706 & 5,085 & 8 \\
+TCGA KIRP & 0.813 & 0.820 & 0.780 & 0.801 & 0.797 & 0.797 & 0.862 & 5,190 & 12 \\
+TCGA PRAD & 0.667 & 0.679 & 0.664 & 0.671 & 0.651 & 0.651 & 0.720 & 5,190 & 18 \\
+TCGA ESCA & 0.543 & 0.526 & 0.572 & 0.598 & 0.602 & 0.602 & 0.677 & 5,190 & 27 \\
+TCGA LGG & 0.775 & 0.764 & 0.741 & 0.769 & 0.795 & 0.795 & 0.834 & 5,190 & 28 \\
+TCGA PAAD & 0.396 & 0.388 & 0.477 & 0.433 & 0.478 & 0.478 & 0.537 & 5,190 & 97 \\
+TCGA READ & 0.389 & 0.495 & 0.431 & 0.502 & 0.493 & 0.493 & 0.682 & 5,190 & 59 \\
+TCGA SARC & 0.606 & 0.551 & 0.711 & 0.672 & 0.681 & 0.681 & 0.758 & 5,145 & 36 \\
+TCGA THYM & 0.600 & 0.682 & 0.566 & 0.563 & 0.649 & 0.649 & 0.793 & 4,770 & 77 \\
+TCGA SKCM & 0.362 & 0.328 & 0.626 & 0.576 & 0.589 & 0.589 & 0.795 & 5,190 & 73 \\
+TCGA MESO & 0.371 & 0.313 & 0.539 & 0.493 & 0.544 & 0.544 & 0.719 & 4,995 & 13 \\
+TCGA TGCT & 0.350 & 0.340 & 0.567 & 0.525 & 0.562 & 0.562 & 0.707 & 5,025 & 88 \\
+TCGA UVM & 0.549 & 0.519 & 0.595 & 0.574 & 0.558 & 0.558 & 0.729 & 5,190 & 18 \\
+TCGA ACC & 0.756 & 0.728 & 0.884 & 0.766 & 0.806 & 0.806 & 0.942 & 4,770 & 8 \\
+TCGA KICH & 0.587 & 0.615 & 0.673 & 0.637 & 0.612 & 0.612 & 0.877 & 5,190 & 93 \\
+\end{longtable}
+\normalsize

@@ -1,0 +1,21 @@
+{
+ "cohorts": 42,
+ "mean_auc_mirburden_ensemble": 0.6693456482713633,
+ "mean_auc_mirna_ridge": 0.6373427343502582,
+ "mean_auc_selected_formula": 0.6595964438439388,
+ "mean_auc_best_formula_after_the_fact": 0.740849481873402,
+ "ensemble_minus_ridge_random_effects": 0.0161647195148961,
+ "ensemble_minus_ridge_low95": 0.0039605786248499,
+ "ensemble_minus_ridge_high95": 0.0283688604049424,
+ "cohorts_ensemble_above_ridge": 30,
+ "mean_auc_automl": 0.6440462456099227,
+ "ensemble_minus_automl_mean": 0.025299402661440647,
+ "cohorts_ensemble_above_automl": 31,
+ "mean_auc_ensemble_plus_clinical": 0.676480073117711,
+ "mean_auc_ridge_plus_clinical": 0.6564893248968056,
+ "mean_auc_clinical_only": 0.5186088412295126,
+ "mean_auc_hybrid": 0.66957,
+ "mean_auc_hybrid_plus_clinical": 0.67666,
+ "cohorts_hybrid_equal_to_ensemble": 39,
+ "cohorts_hybrid_above_ridge": 30
+}

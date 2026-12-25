@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "miRBurden: personalized microRNA pathway burden scoring"
+version: 1.0.0
+repository-code: "https://github.com/itu-bioinformatics-database-lab/mirburden-study"
+authors:
+  - family-names: Kara
+    given-names: Kaan
+    orcid: "https://orcid.org/0009-0007-0789-4077"
+    affiliation: "Istanbul Technical University"
+  - family-names: Cakmak
+    given-names: Ali
+    orcid: "https://orcid.org/0000-0002-1382-6130"
+    affiliation: "Istanbul Technical University"
+preferred-citation:
+  type: article
+  title: "miRBurden: personalized microRNA pathway burden scoring"
+  journal: "Nucleic Acids Research"
+  status: submitted
+  year: 2026
+  authors:
+    - family-names: Kara
+      given-names: Kaan
+    - family-names: Cakmak
+      given-names: Ali

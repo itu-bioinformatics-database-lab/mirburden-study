@@ -1,0 +1,46 @@
+\scriptsize
+\begin{longtable}{llp{3.6cm}rrlr}
+\caption{\textbf{Effect of every single design-choice change.} Each row compares configurations that differ only in the named choice (From $\rightarrow$ To), within a cohort; the change in out-of-fold AUC was averaged over these pairs within each cohort and then over cohorts (95\% $t$ interval over cohorts). Pairs: matched configuration pairs; Cohorts better: share of cohorts with a positive mean change. Figure~5 of the main text summarizes the comparisons with the reference level of each choice.}\label{stab:transitions}\\
+\toprule
+\textbf{Design choice} & \textbf{From} & \textbf{To} & \textbf{Cohorts} & \textbf{Pairs} & \textbf{Change (95\% CI)} & \textbf{Cohorts better} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Design choice} & \textbf{From} & \textbf{To} & \textbf{Cohorts} & \textbf{Pairs} & \textbf{Change (95\% CI)} & \textbf{Cohorts better} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Collection & KEGG & GO biological process & 42 & 31,860 & +0.0117 (+0.0076 to +0.0159) & 81\% \\
+Collection & KEGG & GO molecular function & 42 & 39,825 & +0.0066 (+0.0035 to +0.0097) & 74\% \\
+Collection & KEGG & GO cellular component & 42 & 39,825 & $-$0.0007 ($-$0.0031 to +0.0016) & 36\% \\
+Collection & KEGG & Human-GEM subsystems & 42 & 38,535 & $-$0.0163 ($-$0.0209 to $-$0.0117) & 14\% \\
+Collection & KEGG & Recon3D subsystems & 42 & 38,385 & $-$0.0201 ($-$0.0262 to $-$0.0139) & 17\% \\
+Scoring rule & SUM & LOGSUM & 42 & 47,244 & +0.0080 ($-$0.0073 to +0.0233) & 55\% \\
+Scoring rule & SUM & ZSUM & 42 & 47,244 & $-$0.0034 ($-$0.0277 to +0.0209) & 40\% \\
+Scoring rule & SUM & ZIDF & 42 & 47,244 & $-$0.0036 ($-$0.0275 to +0.0204) & 38\% \\
+Scoring rule & SUM & PLAGE & 42 & 39,279 & $-$0.0036 ($-$0.0297 to +0.0225) & 40\% \\
+Gene weight & Uniform & CRISPRbrain oxidative stress & 3 & 3,915 & +0.0047 (+0.0009 to +0.0085) & 100\% \\
+Gene weight & Uniform & CRISPRbrain lysosomal + oxidative & 3 & 3,915 & +0.0031 ($-$0.0052 to +0.0115) & 67\% \\
+Gene weight & Uniform & CRISPRbrain lysosomal failure & 3 & 3,915 & +0.0031 ($-$0.0044 to +0.0106) & 100\% \\
+Gene weight & Uniform & CRISPR survival / dependency & 42 & 54,810 & +0.0017 ($-$0.0006 to +0.0039) & 55\% \\
+Gene weight & Uniform & LoF constraint (LOEUF) & 42 & 54,810 & $-$0.0003 ($-$0.0010 to +0.0003) & 48\% \\
+Gene weight & Uniform & Disease-gene prior & 42 & 52,080 & $-$0.0110 ($-$0.0151 to $-$0.0068) & 24\% \\
+Target map & Consensus (miRTarBase and TarBase) & miRTarBase v10, all & 42 & 15,339 & +0.0039 ($-$0.0013 to +0.0091) & 64\% \\
+Target map & Consensus (miRTarBase and TarBase) & Expression profiling only & 42 & 15,339 & +0.0014 ($-$0.0031 to +0.0060) & 50\% \\
+Target map & Consensus (miRTarBase and TarBase) & Reporter assay only & 42 & 15,234 & +0.0012 ($-$0.0063 to +0.0088) & 55\% \\
+Target map & Consensus (miRTarBase and TarBase) & miRTarBase current, strong evidence & 42 & 15,249 & $-$0.0008 ($-$0.0086 to +0.0071) & 50\% \\
+Target map & Consensus (miRTarBase and TarBase) & miRTarBase v10, strong evidence & 42 & 15,234 & $-$0.0010 ($-$0.0092 to +0.0071) & 55\% \\
+Target map & Consensus (miRTarBase and TarBase) & TarBase v9, neural & 42 & 15,324 & $-$0.0011 ($-$0.0057 to +0.0035) & 45\% \\
+Target map & Consensus (miRTarBase and TarBase) & TarBase v9, all & 42 & 15,339 & $-$0.0021 ($-$0.0057 to +0.0015) & 38\% \\
+Target map & Consensus (miRTarBase and TarBase) & qPCR only & 42 & 15,189 & $-$0.0023 ($-$0.0101 to +0.0055) & 48\% \\
+Target map & Consensus (miRTarBase and TarBase) & CLIP only & 42 & 15,339 & $-$0.0023 ($-$0.0081 to +0.0034) & 43\% \\
+Target map & Consensus (miRTarBase and TarBase) & miRTarBase current, all & 42 & 15,339 & $-$0.0025 ($-$0.0081 to +0.0031) & 43\% \\
+Target map & Consensus (miRTarBase and TarBase) & Western blot only & 42 & 15,174 & $-$0.0026 ($-$0.0104 to +0.0052) & 48\% \\
+Target map & Consensus (miRTarBase and TarBase) & TarBase v9, high confidence & 42 & 15,339 & $-$0.0032 ($-$0.0072 to +0.0007) & 31\% \\
+Target map & Consensus (miRTarBase and TarBase) & TargetScan 8 (predicted) & 42 & 15,294 & $-$0.0039 ($-$0.0134 to +0.0056) & 52\% \\
+Target map & Consensus (miRTarBase and TarBase) & TarBase v9, low-throughput & 42 & 14,184 & $-$0.0167 ($-$0.0287 to $-$0.0047) & 36\% \\
+Dilution & 0 & 0.5 & 42 & 76,085 & +0.0024 ($-$0.0007 to +0.0054) & 50\% \\
+Dilution & 0 & 1 & 42 & 76,085 & +0.0004 ($-$0.0049 to +0.0058) & 40\% \\
+\end{longtable}
+\normalsize

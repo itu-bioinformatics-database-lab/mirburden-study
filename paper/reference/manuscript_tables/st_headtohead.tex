@@ -1,0 +1,65 @@
+\begin{table*}[p]
+\caption{\textbf{Cohort-by-cohort comparison of miRBurden with miRNA-level and clinical models.} Out-of-fold AUC from the same person-grouped 10-fold cross-validation for every model (Outcome: AD, Alzheimer's disease vs controls; III--IV, stage III--IV vs I--II; $^{o}$ordinal stage, Spearman $\rho$ on the AUC scale; Death 5y and Progr. 3y, death or progression within 5 or 3 years). Each model is shown alone and with clinical covariates (+ clin.). \textbf{Bold AUC}: the highest of the nine compared models in that cohort; $^{*}$, a miRBurden model significantly better than the matching miRNA ridge model in that cohort (miRNA ridge, or miRNA ridge + clinical for models with covariates; paired DeLong test, \textit{P} $<$ 0.05). Row shading shows which model was highest: {\setlength{\fboxsep}{1pt}\colorbox{mbshade}{blue}}, a miRBurden model (29 of 42 cohorts); {\setlength{\fboxsep}{1pt}\colorbox{clinshade}{green}}, clinical covariates alone (2); unshaded, a miRNA model (11). miRBurden models: the \emph{ensemble} of the best configurations of each training fold, alone or with the clinical model added as one more member of the ensemble; the \emph{selected formula}, the single configuration chosen for the cohort inside each training fold from the training people only, alone and combined with the cohort's clinical covariates; and the \emph{hybrid}, the ensemble with miRNA ridge added as one more member (and the clinical model, for hybrid + clinical), which equalled the ensemble in 39 of 42 cohorts. \emph{miRNA ridge}: ridge regression on standardized log miRNA levels, alone or with the same covariates; \emph{Covariates only}: the covariates alone (age and, where recorded, sex, post-mortem interval or stage). Bottom rows: random-effects mean difference over the 42 cohorts with Hartung--Knapp 95\% interval (lower, upper bound); the difference is \textbf{bold} where the interval excludes zero. {\setlength{\fboxsep}{1pt}\colorbox{bestshade}{miRBurden best formula}}, for reference only and not compared: the single configuration with the highest out-of-fold AUC among all 4,770--9,105 configurations of the cohort. Chosen after the held-out results were seen, its AUC is optimistic; it shows how much signal the best pathway score of each cohort can carry (formulas in \ST{18}).}\label{tab:headtohead}%
+\centering\fontsize{6.3pt}{7.6pt}\selectfont\setlength{\tabcolsep}{2.05pt}
+\begin{tabular}{@{}l l r@{\hspace{6pt}} c c@{\hspace{6pt}} c c@{\hspace{6pt}} c c@{\hspace{6pt}} c c@{\hspace{6pt}} c@{\hspace{5pt}} c@{}}
+\toprule
+& & & \multicolumn{6}{c}{\textbf{miRBurden}} & \multicolumn{2}{c}{\textbf{miRNA model}} & \textbf{Clinical} & \cellcolor{bestshade}\textbf{miRBurden}\\
+\cmidrule(lr){4-9}\cmidrule(lr){10-11}\cmidrule(lr){12-12}& & & \multicolumn{2}{c}{\textbf{Ensemble}} & \multicolumn{2}{c}{\textbf{Selected formula}} & \multicolumn{2}{c}{\textbf{Hybrid}} & \multicolumn{2}{c}{\textbf{Ridge}} & \textbf{Covariates} & \cellcolor{bestshade}\textbf{Best}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\textbf{Cohort} & \textbf{Outcome} & \textbf{\textit{n}} & \textbf{alone} & \textbf{+ clin.} & \textbf{alone} & \textbf{+ clin.} & \textbf{alone} & \textbf{+ clin.} & \textbf{alone} & \textbf{+ clin.} & \textbf{only} & \cellcolor{bestshade}\textbf{formula}\\
+\midrule
+\rowcolor{famgrey}\multicolumn{13}{@{}l}{\rule{0pt}{9pt}\textbf{AD brain (ROSMAP; NanoString and small RNA sequencing)}}\\
+\rowcolor{mbshade}ROSMAP NanoString & AD & 458 & 0.827 & \textbf{0.864} & 0.821 & 0.859 & 0.827 & \textbf{0.864} & 0.819 & 0.855 & 0.682 & \cellcolor{bestshade}0.853 \\
+\rowcolor{mbshade}ROSMAP sequencing & AD & 277 & 0.754 & 0.757 & 0.777 & \textbf{0.786} & 0.754 & 0.757 & 0.760 & 0.759 & 0.547 & \cellcolor{bestshade}0.797 \\
+\rowcolor{famgrey}\multicolumn{13}{@{}l}{\rule{0pt}{9pt}\textbf{Dementia serum (GSE120584; microarray)}}\\
+Dementia serum & AD & 1,309 & 0.851 & 0.894 & 0.835 & 0.892 & 0.858 & 0.899 & 0.862 & \textbf{0.907} & 0.816 & \cellcolor{bestshade}0.844 \\
+\rowcolor{famgrey}\multicolumn{13}{@{}l}{\rule{0pt}{9pt}\textbf{Cancer serum (GSE211692; microarray)}}\\
+Serum biliary & III--IV & 295 & 0.787 & 0.789 & 0.782 & 0.790 & 0.787 & 0.789 & 0.794 & \textbf{0.796} & 0.602 & \cellcolor{bestshade}0.827 \\
+\rowcolor{mbshade}Serum bladder & Stage$^{o}$ & 163 & 0.585 & \textbf{0.586} & 0.570 & 0.572 & 0.585 & \textbf{0.586} & 0.584 & 0.575 & 0.532 & \cellcolor{bestshade}0.675 \\
+\rowcolor{mbshade}Serum breast & III--IV & 472 & 0.844 & 0.844 & \textbf{0.849} & 0.848 & 0.844 & 0.844 & 0.836 & 0.838 & 0.572 & \cellcolor{bestshade}0.904 \\
+\rowcolor{mbshade}Serum colorectal & III--IV & 1,169 & 0.854 & 0.854 & 0.848 & 0.848 & \textbf{0.856} & 0.856 & 0.852 & 0.852 & 0.553 & \cellcolor{bestshade}0.854 \\
+\rowcolor{mbshade}Serum esophageal & III--IV & 501 & \textbf{0.691} & \textbf{0.691} & 0.683 & 0.677 & \textbf{0.691} & \textbf{0.691} & 0.679 & 0.676 & 0.410 & \cellcolor{bestshade}0.719 \\
+\rowcolor{clinshade}Serum gastric & Stage$^{o}$ & 1,359 & 0.512 & 0.513 & 0.496 & 0.510 & 0.512 & 0.513 & 0.493 & 0.528 & \textbf{0.530} & \cellcolor{bestshade}0.550 \\
+\rowcolor{mbshade}Serum hepatocellular & III--IV & 331 & 0.720$^{*}$ & \textbf{0.722}$^{*}$ & 0.700 & 0.722$^{*}$ & 0.720$^{*}$ & \textbf{0.722}$^{*}$ & 0.661 & 0.669 & 0.574 & \cellcolor{bestshade}0.755 \\
+\rowcolor{mbshade}Serum lung & III--IV & 1,500 & 0.703 & 0.720 & 0.740 & \textbf{0.753} & 0.703 & 0.720 & 0.712 & 0.734 & 0.614 & \cellcolor{bestshade}0.743 \\
+\rowcolor{mbshade}Serum ovarian & III--IV & 382 & 0.732$^{*}$ & \textbf{0.743}$^{*}$ & 0.679 & 0.694 & 0.732$^{*}$ & \textbf{0.743}$^{*}$ & 0.661 & 0.672 & 0.601 & \cellcolor{bestshade}0.734 \\
+\rowcolor{mbshade}Serum pancreatic & III--IV & 757 & 0.826 & \textbf{0.826} & 0.807 & 0.809 & 0.825 & 0.826 & 0.816 & 0.821 & 0.538 & \cellcolor{bestshade}0.828 \\
+\rowcolor{mbshade}Serum prostate & III--IV & 809 & \textbf{0.568}$^{*}$ & 0.567$^{*}$ & 0.553 & 0.557 & \textbf{0.568}$^{*}$ & 0.567$^{*}$ & 0.532 & 0.529 & 0.535 & \cellcolor{bestshade}0.613 \\
+\rowcolor{mbshade}Serum sarcoma & III--IV & 296 & 0.627$^{*}$ & 0.626 & 0.622 & \textbf{0.630} & 0.627$^{*}$ & 0.626 & 0.570 & 0.585 & 0.435 & \cellcolor{bestshade}0.689 \\
+\rowcolor{famgrey}\multicolumn{13}{@{}l}{\rule{0pt}{9pt}\textbf{Cancer tissue (TCGA; small RNA sequencing)}}\\
+\rowcolor{mbshade}TCGA ACC & III--IV & 77 & 0.806 & 0.806 & \textbf{0.884}$^{*}$ & 0.855$^{*}$ & 0.806 & 0.806 & 0.756 & 0.741 & 0.261 & \cellcolor{bestshade}0.942 \\
+TCGA BLCA & III--IV & 396 & 0.742 & 0.742 & 0.718 & 0.714 & 0.742 & 0.742 & \textbf{0.744} & 0.740 & 0.489 & \cellcolor{bestshade}0.770 \\
+\rowcolor{mbshade}TCGA BRCA & III--IV & 1,012 & \textbf{0.601} & \textbf{0.601} & 0.565 & 0.558 & \textbf{0.601} & \textbf{0.601} & 0.601 & 0.594 & 0.441 & \cellcolor{bestshade}0.619 \\
+\rowcolor{mbshade}TCGA CESC & III--IV & 288 & 0.653 & \textbf{0.656} & 0.596 & 0.591 & 0.653 & \textbf{0.656} & 0.644 & 0.648 & 0.589 & \cellcolor{bestshade}0.706 \\
+TCGA COAD & III--IV & 381 & 0.652 & 0.653 & 0.602 & 0.613 & 0.652 & 0.653 & 0.648 & \textbf{0.657} & 0.577 & \cellcolor{bestshade}0.706 \\
+\rowcolor{mbshade}TCGA ESCA & III--IV & 173 & \textbf{0.602} & 0.596 & 0.572 & 0.566 & \textbf{0.602} & 0.596 & 0.543 & 0.559 & 0.387 & \cellcolor{bestshade}0.677 \\
+TCGA HNSC & III--IV & 506 & 0.654 & 0.656 & 0.629 & 0.646 & 0.654 & 0.656 & 0.660 & \textbf{0.662} & 0.571 & \cellcolor{bestshade}0.689 \\
+\rowcolor{mbshade}TCGA KICH & III--IV & 65 & 0.612 & 0.612 & 0.673 & \textbf{0.704} & 0.612 & 0.612 & 0.587 & 0.590 & 0.451 & \cellcolor{bestshade}0.877 \\
+\rowcolor{mbshade}TCGA KIRC & III--IV & 459 & \textbf{0.762} & 0.760 & 0.755 & 0.755 & \textbf{0.762} & 0.760 & 0.759 & 0.753 & 0.535 & \cellcolor{bestshade}0.788 \\
+TCGA KIRP & III--IV & 251 & 0.797 & 0.797 & 0.780 & 0.790 & 0.797 & 0.797 & 0.813 & \textbf{0.832} & 0.368 & \cellcolor{bestshade}0.862 \\
+\rowcolor{mbshade}TCGA LGG & Death 5y & 160 & 0.795 & \textbf{0.838} & 0.741 & 0.814 & 0.795 & \textbf{0.838} & 0.775 & 0.837 & 0.752 & \cellcolor{bestshade}0.834 \\
+\rowcolor{mbshade}TCGA LIHC & III--IV & 341 & 0.628 & 0.646 & 0.638 & \textbf{0.666} & 0.628 & 0.646 & 0.619 & 0.655 & 0.564 & \cellcolor{bestshade}0.697 \\
+TCGA LUAD & III--IV & 486 & 0.621 & 0.621 & 0.601 & 0.595 & 0.621 & 0.621 & \textbf{0.635} & 0.619 & 0.398 & \cellcolor{bestshade}0.671 \\
+\rowcolor{clinshade}TCGA LUSC & III--IV & 453 & 0.528$^{*}$ & 0.521 & 0.518$^{*}$ & 0.502 & 0.528$^{*}$ & 0.521 & 0.431 & 0.519 & \textbf{0.536} & \cellcolor{bestshade}0.588 \\
+\rowcolor{mbshade}TCGA MESO & III--IV & 85 & \textbf{0.544}$^{*}$ & 0.542 & 0.539$^{*}$ & 0.537$^{*}$ & \textbf{0.544}$^{*}$ & 0.542 & 0.371 & 0.400 & 0.414 & \cellcolor{bestshade}0.719 \\
+TCGA OV & III--IV & 459 & 0.593 & 0.593 & 0.591 & 0.580 & 0.593 & 0.593 & \textbf{0.656} & 0.629 & 0.317 & \cellcolor{bestshade}0.757 \\
+\rowcolor{mbshade}TCGA PAAD & Stage$^{o}$ & 152 & \textbf{0.478}$^{*}$ & \textbf{0.478} & 0.477 & 0.474 & \textbf{0.478}$^{*}$ & \textbf{0.478} & 0.396 & 0.413 & 0.440 & \cellcolor{bestshade}0.537 \\
+TCGA PRAD & Progr. 3y & 237 & 0.651 & 0.649 & 0.664 & 0.662 & 0.651 & 0.649 & 0.667 & \textbf{0.672} & 0.512 & \cellcolor{bestshade}0.720 \\
+\rowcolor{mbshade}TCGA READ & III--IV & 141 & \textbf{0.493}$^{*}$ & \textbf{0.493}$^{*}$ & 0.431 & 0.415 & \textbf{0.493}$^{*}$ & \textbf{0.493}$^{*}$ & 0.389 & 0.362 & 0.357 & \cellcolor{bestshade}0.682 \\
+\rowcolor{mbshade}TCGA SARC & Death 5y & 138 & 0.681$^{*}$ & 0.697 & 0.711$^{*}$ & \textbf{0.752}$^{*}$ & 0.681$^{*}$ & 0.697 & 0.606 & 0.644 & 0.571 & \cellcolor{bestshade}0.758 \\
+\rowcolor{mbshade}TCGA SKCM & III--IV & 93 & 0.589$^{*}$ & 0.574 & \textbf{0.626}$^{*}$ & 0.574 & 0.589$^{*}$ & 0.574 & 0.362 & 0.465 & 0.466 & \cellcolor{bestshade}0.795 \\
+TCGA STAD & III--IV & 383 & 0.558 & 0.555 & 0.526 & 0.521 & 0.558 & 0.555 & \textbf{0.560} & 0.548 & 0.462 & \cellcolor{bestshade}0.628 \\
+\rowcolor{mbshade}TCGA TGCT & Progr. 3y & 83 & 0.562$^{*}$ & 0.584 & 0.567$^{*}$ & \textbf{0.619} & 0.562$^{*}$ & 0.584 & 0.350 & 0.597 & 0.571 & \cellcolor{bestshade}0.707 \\
+\rowcolor{mbshade}TCGA THCA & III--IV & 492 & 0.740 & 0.856 & 0.719 & \textbf{0.861} & 0.740 & 0.856 & 0.726 & 0.861 & 0.841 & \cellcolor{bestshade}0.756 \\
+\rowcolor{mbshade}TCGA THYM & III--IV & 121 & 0.649 & \textbf{0.650} & 0.566 & 0.548 & 0.649 & \textbf{0.650} & 0.600 & 0.636 & 0.595 & \cellcolor{bestshade}0.793 \\
+TCGA UCEC & III--IV & 512 & 0.684 & 0.683 & 0.658 & 0.657 & 0.684 & 0.683 & \textbf{0.693} & 0.684 & 0.432 & \cellcolor{bestshade}0.723 \\
+\rowcolor{mbshade}TCGA UVM & III--IV & 80 & 0.558 & 0.558 & 0.595 & \textbf{0.609} & 0.558 & 0.558 & 0.549 & 0.463 & 0.346 & \cellcolor{bestshade}0.729 \\
+\midrule
+\multicolumn{3}{l}{\textit{Mean AUC over 42 cohorts}} & 0.669 & 0.676 & 0.660 & 0.670 & 0.670 & 0.677 & 0.637 & 0.656 & 0.519 & \cellcolor{bestshade}0.741 \\
+\multicolumn{3}{l}{\textit{Cohorts in which highest}} & 8 & 12 & 3 & 9 & 9 & 11 & 5 & 6 & 2 &  \\
+\midrule
+\multicolumn{3}{l}{\begin{tabular}[t]{@{}l@{}}\textit{Difference from}\\\textit{miRNA ridge (95\% CI)}\end{tabular}} & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}\textbf{+0.016}\\(0.004,\\0.028)\end{tabular}} & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}\textbf{+0.026}\\(0.012,\\0.041)\end{tabular}} & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}+0.007\\($-$0.010,\\0.023)\end{tabular}} & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}\textbf{+0.020}\\(0.002,\\0.038)\end{tabular}} & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}\textbf{+0.016}\\(0.004,\\0.028)\end{tabular}} & -- & -- & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}+0.010\\($-$0.000,\\0.021)\end{tabular}} & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}\textbf{$-$0.120}\\($-$0.166,\\$-$0.075)\end{tabular}} &  \\[8pt]
+\multicolumn{3}{l}{\begin{tabular}[t]{@{}l@{}}\textit{Difference from}\\\textit{covariates only (95\% CI)}\end{tabular}} &  & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}\textbf{+0.156}\\(0.121,\\0.191)\end{tabular}} &  & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}\textbf{+0.148}\\(0.110,\\0.186)\end{tabular}} &  & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}\textbf{+0.156}\\(0.121,\\0.191)\end{tabular}} &  & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}\textbf{+0.133}\\(0.096,\\0.170)\end{tabular}} & -- &  \\[8pt]
+\multicolumn{3}{l}{\begin{tabular}[t]{@{}l@{}}\textit{Difference from miRNA}\\\textit{ridge + clinical (95\% CI)}\end{tabular}} &  & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}+0.005\\($-$0.002,\\0.012)\end{tabular}} &  & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}$-$0.000\\($-$0.012,\\0.011)\end{tabular}} &  & {\fontsize{5.6pt}{6.7pt}\selectfont\begin{tabular}[t]{@{}c@{}}+0.005\\($-$0.002,\\0.012)\end{tabular}} &  & -- &  &  \\[8pt]
+\botrule
+\end{tabular}
+\end{table*}

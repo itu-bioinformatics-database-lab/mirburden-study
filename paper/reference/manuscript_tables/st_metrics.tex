@@ -1,0 +1,36 @@
+\scriptsize
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.6cm}ccccccc@{}}
+\caption{\textbf{Precision--recall and threshold-dependent metrics over the 39 binary outcomes.} Upper rows: mean over cohorts of each metric from the out-of-fold predictions. Threshold-dependent metrics (balanced accuracy, sensitivity, specificity, F1 score and Matthews correlation coefficient, MCC) use a threshold equal to the outcome prevalence among the training people of each fold, so no held-out information is used. Lower rows (italics): mean per-cohort difference between two models and, in parentheses, the cohorts in which the first model was higher; \textbf{bold}, two-sided Wilcoxon signed-rank \textit{P} $<$ 0.05. AUPRC, area under the precision--recall curve.}\label{stab:metrics}\\
+\toprule
+\textbf{Model} & \textbf{AUC} & \textbf{AUPRC} & \textbf{Balanced accuracy} & \textbf{Sensitivity} & \textbf{Specificity} & \textbf{F1} & \textbf{MCC} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Model} & \textbf{AUC} & \textbf{AUPRC} & \textbf{Balanced accuracy} & \textbf{Sensitivity} & \textbf{Specificity} & \textbf{F1} & \textbf{MCC} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+miRBurden ensemble & 0.680 & 0.590 & 0.648 & 0.644 & 0.651 & 0.567 & 0.263 \\
+miRBurden ensemble + clinical & 0.688 & 0.596 & 0.651 & 0.648 & 0.653 & 0.570 & 0.269 \\
+miRBurden selected formula & 0.671 & 0.585 & 0.631 & 0.619 & 0.643 & 0.550 & 0.234 \\
+miRBurden selected formula + clinical & 0.681 & 0.594 & 0.642 & 0.634 & 0.650 & 0.561 & 0.253 \\
+miRBurden hybrid & 0.681 & 0.590 & 0.648 & 0.645 & 0.651 & 0.568 & 0.264 \\
+miRBurden hybrid + clinical & 0.688 & 0.596 & 0.651 & 0.648 & 0.653 & 0.570 & 0.269 \\
+miRNA ridge & 0.649 & 0.563 & 0.634 & 0.614 & 0.653 & 0.543 & 0.237 \\
+miRNA ridge + clinical & 0.668 & 0.576 & 0.646 & 0.640 & 0.652 & 0.563 & 0.260 \\
+Ensemble of miRNA models & 0.653 & 0.566 & 0.633 & 0.615 & 0.651 & 0.542 & 0.232 \\
+Ensemble of miRNA models + clinical & 0.665 & 0.577 & 0.638 & 0.630 & 0.646 & 0.556 & 0.244 \\
+Clinical only & 0.520 & 0.455 & 0.556 & 0.553 & 0.559 & 0.478 & 0.101 \\
+\textit{miRBurden ensemble $-$ miRNA ridge} & \textbf{+0.032 (27/39)} & \textbf{+0.027 (25/39)} & \textbf{+0.014 (23/39)} & \textbf{+0.030 (22/39)} & $-$0.002 (21/39) & \textbf{+0.024 (24/39)} & \textbf{+0.026 (23/39)} \\
+\textit{miRBurden ensemble + clinical $-$ miRNA ridge + clinical} & \textbf{+0.020 (26/39)} & \textbf{+0.020 (26/39)} & +0.004 (25/39) & +0.008 (20/39) & +0.001 (19/39) & +0.007 (22/39) & +0.009 (25/39) \\
+\textit{miRBurden ensemble $-$ ensemble of miRNA models} & +0.027 (20/39) & \textbf{+0.023 (22/39)} & +0.015 (21/39) & +0.029 (18/39) & +0.001 (20/39) & +0.024 (21/39) & +0.030 (21/39) \\
+\textit{miRBurden ensemble + clinical $-$ ensemble of miRNA models + clinical} & +0.023 (19/39) & +0.019 (23/39) & +0.013 (21/39) & \textbf{+0.018 (20/39)} & +0.007 (22/39) & +0.014 (23/39) & +0.025 (21/39) \\
+\textit{miRBurden selected formula $-$ miRNA ridge} & +0.022 (20/39) & +0.022 (22/39) & $-$0.003 (15/39) & +0.005 (12/39) & $-$0.010 (17/39) & +0.007 (16/39) & $-$0.003 (15/39) \\
+\textit{miRBurden selected formula + clinical $-$ miRNA ridge + clinical} & +0.013 (21/39) & \textbf{+0.018 (23/39)} & $-$0.005 (13/39) & $-$0.007 (13/39) & $-$0.003 (12/39) & $-$0.002 (14/39) & $-$0.007 (13/39) \\
+\textit{miRBurden ensemble + clinical $-$ clinical only} & \textbf{+0.168 (38/39)} & \textbf{+0.141 (38/39)} & \textbf{+0.095 (35/39)} & \textbf{+0.095 (29/39)} & \textbf{+0.095 (26/39)} & \textbf{+0.092 (32/39)} & \textbf{+0.168 (35/39)} \\
+\textit{miRBurden hybrid $-$ miRNA ridge} & \textbf{+0.032 (27/39)} & \textbf{+0.027 (25/39)} & \textbf{+0.014 (23/39)} & \textbf{+0.031 (22/39)} & $-$0.002 (21/39) & \textbf{+0.024 (24/39)} & \textbf{+0.027 (23/39)} \\
+\textit{miRBurden hybrid + clinical $-$ miRNA ridge + clinical} & \textbf{+0.020 (26/39)} & \textbf{+0.020 (26/39)} & +0.004 (25/39) & +0.008 (20/39) & +0.001 (19/39) & +0.007 (22/39) & +0.009 (24/39) \\
+\textit{miRBurden hybrid $-$ miRBurden ensemble} & +0.000 (2/39) & +0.000 (2/39) & +0.000 (3/39) & +0.001 (2/39) & +0.000 (2/39) & +0.001 (3/39) & +0.001 (3/39) \\
+\end{longtable}
+\normalsize

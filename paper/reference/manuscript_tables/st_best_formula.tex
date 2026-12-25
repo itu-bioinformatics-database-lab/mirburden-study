@@ -1,0 +1,57 @@
+\scriptsize
+\begin{longtable}{@{}lccc>{\raggedright\arraybackslash}p{4.6cm}rr@{}}
+\caption{\textbf{The best single formula of each cohort, identified after the fact.} For reference: the configuration with the highest out-of-fold AUC among all configurations of the cohort. Because it was chosen by looking at the held-out results, its AUC is optimistic; the honest counterparts are the miRBurden ensemble and the selected formula (Table~2 of the main text). Formula: target map (MTB, miRTarBase current; MTB10, miRTarBase v10; Consensus, pairs in both miRTarBase and TarBase; Reporter/Western/qPCR/CLIP/Expression, miRTarBase pairs supported by that experiment), dilution $\alpha$, gene-set collection, gene weight (LOEUF, loss-of-function constraint; CRISPR, CRISPRbrain neuronal survival or DepMap dependency; ox., oxidative stress; lys., lysosomal failure) and scoring rule. Share above miRNA ridge: share of the cohort's configurations that beat miRNA ridge.}\label{stab:bestformula}\\
+\toprule
+\textbf{Cohort} & \textbf{Best AUC (after the fact)} & \textbf{miRBurden ensemble} & \textbf{miRNA ridge} & \textbf{Formula} & \textbf{Configurations} & \textbf{Share above miRNA ridge} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Cohort} & \textbf{Best AUC (after the fact)} & \textbf{miRBurden ensemble} & \textbf{miRNA ridge} & \textbf{Formula} & \textbf{Configurations} & \textbf{Share above miRNA ridge} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+ROSMAP NanoString & 0.853 & 0.827 & 0.819 & TarBase, $\alpha$=1, KEGG, CRISPR, LOGSUM & 9,105 & 33\% \\
+ROSMAP sequencing & 0.797 & 0.754 & 0.760 & Reporter, $\alpha$=0.5, GO MF, CRISPRbrain lys.+ox., PLAGE & 9,105 & 11\% \\
+Dementia serum & 0.844 & 0.851 & 0.862 & Expression, $\alpha$=1, GO BP, CRISPRbrain ox., LOGSUM & 9,105 & 0\% \\
+Serum biliary & 0.827 & 0.787 & 0.794 & Reporter, $\alpha$=1, GO BP, CRISPR, ZSUM & 5,175 & 4\% \\
+Serum bladder & 0.675 & 0.585 & 0.584 & Consensus, $\alpha$=0.5, GO MF, CRISPR, SUM & 5,190 & 13\% \\
+Serum breast & 0.904 & 0.844 & 0.836 & TarBase neural, $\alpha$=0, Recon3D, CRISPR, ZIDF & 5,205 & 85\% \\
+Serum colorectal & 0.854 & 0.854 & 0.852 & MTB10 all, $\alpha$=1, GO BP, LOEUF, LOGSUM & 5,190 & 0\% \\
+Serum esophageal & 0.719 & 0.691 & 0.679 & Reporter, $\alpha$=1, GO CC, prior, SUM & 5,190 & 7\% \\
+Serum gastric & 0.550 & 0.512 & 0.493 & CLIP, $\alpha$=0, KEGG, CRISPR, ZIDF & 5,190 & 22\% \\
+Serum hepatocellular & 0.755 & 0.720 & 0.661 & MTB all, $\alpha$=0.5, GO CC, CRISPR, SUM & 5,190 & 26\% \\
+Serum lung & 0.743 & 0.703 & 0.712 & TarBase, $\alpha$=0.5, KEGG, CRISPR, SUM & 5,205 & 1\% \\
+Serum ovarian & 0.734 & 0.732 & 0.661 & Reporter, $\alpha$=0.5, GO CC, uniform, SUM & 5,190 & 29\% \\
+Serum pancreatic & 0.828 & 0.826 & 0.816 & MTB10 all, $\alpha$=0.5, GO BP, CRISPR, LOGSUM & 5,190 & 1\% \\
+Serum prostate & 0.613 & 0.568 & 0.532 & MTB strong, $\alpha$=1, GO BP, uniform, SUM & 5,190 & 22\% \\
+Serum sarcoma & 0.689 & 0.627 & 0.570 & TarBase, $\alpha$=1, GO CC, uniform, ZIDF & 5,190 & 16\% \\
+TCGA ACC & 0.942 & 0.806 & 0.756 & Reporter, $\alpha$=1, KEGG, CRISPR, ZIDF & 4,770 & 8\% \\
+TCGA BLCA & 0.770 & 0.742 & 0.744 & TargetScan, $\alpha$=0.5, KEGG, CRISPR, PLAGE & 5,190 & 2\% \\
+TCGA BRCA & 0.619 & 0.601 & 0.601 & Reporter, $\alpha$=1, GO CC, uniform, ZSUM & 5,205 & 1\% \\
+TCGA CESC & 0.706 & 0.653 & 0.644 & MTB10 strong, $\alpha$=0, GO MF, CRISPR, SUM & 5,085 & 8\% \\
+TCGA COAD & 0.706 & 0.652 & 0.648 & MTB10 all, $\alpha$=0, GO MF, CRISPR, LOGSUM & 5,190 & 7\% \\
+TCGA ESCA & 0.677 & 0.602 & 0.543 & MTB10 strong, $\alpha$=0, Human-GEM, LOEUF, ZSUM & 5,190 & 27\% \\
+TCGA HNSC & 0.689 & 0.654 & 0.660 & MTB10 strong, $\alpha$=1, GO CC, CRISPR, ZSUM & 5,190 & 2\% \\
+TCGA KICH & 0.877 & 0.612 & 0.587 & MTB all, $\alpha$=1, Human-GEM, CRISPR, ZIDF & 5,190 & 93\% \\
+TCGA KIRC & 0.788 & 0.762 & 0.759 & qPCR, $\alpha$=1, GO MF, CRISPR, LOGSUM & 5,190 & 4\% \\
+TCGA KIRP & 0.862 & 0.797 & 0.813 & TarBase high, $\alpha$=0, GO BP, uniform, LOGSUM & 5,190 & 12\% \\
+TCGA LGG & 0.834 & 0.795 & 0.775 & TarBase, $\alpha$=0, Recon3D, prior, LOGSUM & 5,190 & 28\% \\
+TCGA LIHC & 0.697 & 0.628 & 0.619 & qPCR, $\alpha$=1, GO MF, uniform, SUM & 5,190 & 34\% \\
+TCGA LUAD & 0.671 & 0.621 & 0.635 & MTB10 all, $\alpha$=0, Human-GEM, prior, ZIDF & 5,190 & 3\% \\
+TCGA LUSC & 0.588 & 0.528 & 0.431 & MTB10 all, $\alpha$=0.5, KEGG, CRISPR, PLAGE & 5,190 & 6\% \\
+TCGA MESO & 0.719 & 0.544 & 0.371 & CLIP, $\alpha$=1, GO BP, prior, ZIDF & 4,995 & 13\% \\
+TCGA OV & 0.757 & 0.593 & 0.656 & MTB strong, $\alpha$=1, GO MF, CRISPR, LOGSUM & 5,190 & 40\% \\
+TCGA PAAD & 0.537 & 0.478 & 0.396 & TarBase low, $\alpha$=0, GO CC, CRISPR, ZSUM & 5,190 & 97\% \\
+TCGA PRAD & 0.720 & 0.651 & 0.667 & MTB all, $\alpha$=0.5, GO CC, CRISPR, LOGSUM & 5,190 & 18\% \\
+TCGA READ & 0.682 & 0.493 & 0.389 & TarBase, $\alpha$=0, Human-GEM, prior, ZSUM & 5,190 & 59\% \\
+TCGA SARC & 0.758 & 0.681 & 0.606 & TargetScan, $\alpha$=0, Human-GEM, LOEUF, ZSUM & 5,145 & 36\% \\
+TCGA SKCM & 0.795 & 0.589 & 0.362 & Expression, $\alpha$=1, Human-GEM, CRISPR, LOGSUM & 5,190 & 73\% \\
+TCGA STAD & 0.628 & 0.558 & 0.560 & TargetScan, $\alpha$=0.5, GO MF, LOEUF, ZSUM & 5,190 & 7\% \\
+TCGA TGCT & 0.707 & 0.562 & 0.350 & MTB10 all, $\alpha$=1, KEGG, prior, LOGSUM & 5,025 & 88\% \\
+TCGA THCA & 0.756 & 0.740 & 0.726 & MTB strong, $\alpha$=1, Recon3D, uniform, LOGSUM & 5,055 & 4\% \\
+TCGA THYM & 0.793 & 0.649 & 0.600 & TarBase neural, $\alpha$=0, Recon3D, CRISPR, SUM & 4,770 & 77\% \\
+TCGA UCEC & 0.723 & 0.684 & 0.693 & TargetScan, $\alpha$=0.5, GO CC, uniform, ZSUM & 5,175 & 9\% \\
+TCGA UVM & 0.729 & 0.558 & 0.549 & TarBase low, $\alpha$=1, KEGG, prior, ZIDF & 5,190 & 18\% \\
+\end{longtable}
+\normalsize

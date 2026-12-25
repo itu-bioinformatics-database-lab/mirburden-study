@@ -1,0 +1,19 @@
+# The environment of the paper's runs (conda-forge; Python 3.11).
+name: mirburden-study
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=1.26
+  - pandas=2.2
+  - scipy=1.13
+  - scikit-learn=1.5
+  - statsmodels=0.14
+  - matplotlib=3.9
+  - openpyxl
+  - joblib
+  - tabulate
+  - py-xgboost
+  - pip
+  - pip:
+      - synapseclient

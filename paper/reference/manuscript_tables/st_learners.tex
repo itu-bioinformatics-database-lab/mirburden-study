@@ -1,0 +1,31 @@
+\footnotesize
+\begin{longtable}{@{}lcccc@{}}
+\caption{\textbf{The miRBurden ensemble compared with 15 machine-learning classifiers and AutoML trained on miRNA levels.} All classifiers used the same person-grouped 10-fold partitions as miRBurden and log miRNA levels as input; hyperparameters were tuned by inner cross-validation inside each training fold. AutoML chose, inside each training fold, the classifier with the best inner cross-validation score. Mean AUC is over the cohorts in which the classifier could be fitted (Gaussian naive Bayes and shrinkage LDA: 39 cohorts with binary outcomes); the miRBurden ensemble averaged 0.669 over all 42 cohorts and 0.680 over those 39. Difference: mean over cohorts of the per-cohort AUC difference (miRBurden minus classifier), with a paired $t$ interval; \textit{P}: two-sided Wilcoxon signed-rank test over cohorts.}\label{stab:learners}\\
+\toprule
+\textbf{Classifier on log miRNA levels} & \textbf{Mean AUC} & \textbf{Difference (95\% CI)} & \textbf{miRBurden higher} & \textbf{Wilcoxon \textit{P}} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Classifier on log miRNA levels} & \textbf{Mean AUC} & \textbf{Difference (95\% CI)} & \textbf{miRBurden higher} & \textbf{Wilcoxon \textit{P}} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Soft voting of classifiers & 0.657 & +0.012 (0.000 to 0.024) & 21/42 & 0.138 \\
+XGBoost & 0.651 & +0.018 (0.006 to 0.031) & 33/42 & $<$0.001 \\
+Logistic regression, L2 & 0.651 & +0.019 (0.006 to 0.031) & 29/42 & 0.003 \\
+Random forest & 0.650 & +0.019 (0.007 to 0.032) & 32/42 & 0.002 \\
+Extremely randomized trees & 0.650 & +0.020 (0.006 to 0.034) & 30/42 & 0.004 \\
+Multilayer perceptron & 0.647 & +0.023 (0.012 to 0.034) & 28/42 & $<$0.001 \\
+Elastic net logistic regression & 0.646 & +0.023 (0.010 to 0.036) & 29/42 & 0.002 \\
+AutoML: best classifier chosen in training & 0.644 & +0.025 (0.012 to 0.038) & 31/42 & $<$0.001 \\
+Logistic regression, L1 & 0.640 & +0.030 (0.015 to 0.045) & 35/42 & $<$0.001 \\
+Histogram gradient boosting & 0.633 & +0.036 (0.019 to 0.054) & 32/42 & $<$0.001 \\
+Shrinkage LDA & 0.633 & +0.048 (0.031 to 0.064) & 34/39 & $<$0.001 \\
+Stacked classifiers & 0.628 & +0.042 (0.020 to 0.063) & 30/42 & $<$0.001 \\
+Gaussian naive Bayes & 0.623 & +0.057 (0.041 to 0.074) & 35/39 & $<$0.001 \\
+SVM, RBF kernel & 0.620 & +0.049 (0.033 to 0.065) & 37/42 & $<$0.001 \\
+k-nearest neighbours & 0.609 & +0.060 (0.044 to 0.077) & 36/42 & $<$0.001 \\
+SVM, linear kernel & 0.596 & +0.073 (0.043 to 0.103) & 35/42 & $<$0.001 \\
+\end{longtable}
+\normalsize

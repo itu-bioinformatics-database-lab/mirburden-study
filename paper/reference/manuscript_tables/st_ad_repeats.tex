@@ -1,0 +1,33 @@
+\footnotesize
+\begin{longtable}{@{}llcccc@{}}
+\caption{\textbf{AD and dementia cohorts over 20 random 10-fold partitions.} Each partition re-ran the whole pipeline, including the configuration search, so these values show how stable each comparison is to the choice of folds. Difference: mean over partitions of the AUC difference from miRNA ridge in the same partition, with a 95\% interval over partitions. $^{a}$Consensus map, $\alpha$=1, Recon3D, LOEUF weights, SUM; chosen in an earlier analysis of the ROSMAP NanoString data only. In the NanoString cohort it was therefore not tested independently; the ROSMAP sequencing cohort (different people, different platform) is an independent test.}\label{stab:adrepeats}\\
+\toprule
+\textbf{Cohort} & \textbf{Model} & \textbf{Mean AUC (SD)} & \textbf{miRNA ridge} & \textbf{Difference (95\% CI)} & \textbf{Partitions higher} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Cohort} & \textbf{Model} & \textbf{Mean AUC (SD)} & \textbf{miRNA ridge} & \textbf{Difference (95\% CI)} & \textbf{Partitions higher} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+ROSMAP NanoString & miRBurden ensemble & 0.829 (0.006) & 0.816 & +0.014 (0.010 to 0.017) & 20/20 \\
+ & miRBurden top-10 average & 0.835 (0.005) & 0.816 & +0.019 (0.016 to 0.022) & 20/20 \\
+ & miRBurden selected & 0.823 (0.007) & 0.816 & +0.008 (0.004 to 0.011) & 20/20 \\
+ & Configuration fixed in advance$^{a}$ & 0.847 (0.004) & 0.816 & +0.031 (0.027 to 0.035) & 20/20 \\
+ & Ensemble of miRNA models & 0.838 (0.005) & 0.816 & +0.022 (0.018 to 0.026) & 20/20 \\
+ & miRNA model selected in training & 0.839 (0.005) & 0.816 & +0.023 (0.019 to 0.028) & 20/20 \\
+ROSMAP sequencing & miRBurden ensemble & 0.753 (0.012) & 0.761 & $-$0.007 ($-$0.015 to $-$0.000) & 3/20 \\
+ & miRBurden top-10 average & 0.767 (0.012) & 0.761 & +0.006 (0.000 to 0.012) & 17/20 \\
+ & miRBurden selected & 0.759 (0.018) & 0.761 & $-$0.002 ($-$0.015 to 0.011) & 9/20 \\
+ & Configuration fixed in advance$^{a}$ & 0.786 (0.008) & 0.761 & +0.025 (0.020 to 0.031) & 20/20 \\
+ & Ensemble of miRNA models & 0.768 (0.007) & 0.761 & +0.007 (0.003 to 0.011) & 19/20 \\
+ & miRNA model selected in training & 0.762 (0.010) & 0.761 & +0.001 ($-$0.005 to 0.007) & 13/20 \\
+Dementia serum & miRBurden ensemble & 0.849 (0.003) & 0.860 & $-$0.010 ($-$0.012 to $-$0.009) & 0/20 \\
+ & miRBurden top-10 average & 0.842 (0.003) & 0.860 & $-$0.017 ($-$0.020 to $-$0.015) & 0/20 \\
+ & miRBurden selected & 0.837 (0.004) & 0.860 & $-$0.023 ($-$0.026 to $-$0.020) & 0/20 \\
+ & Configuration fixed in advance$^{a}$ & 0.753 (0.003) & 0.860 & $-$0.106 ($-$0.109 to $-$0.104) & 0/20 \\
+ & Ensemble of miRNA models & 0.858 (0.003) & 0.860 & $-$0.001 ($-$0.002 to $-$0.001) & 0/20 \\
+ & miRNA model selected in training & 0.860 (0.003) & 0.860 & +0.000 (0.000 to 0.000) & 0/20 \\
+\end{longtable}
+\normalsize

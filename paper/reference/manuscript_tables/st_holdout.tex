@@ -1,0 +1,23 @@
+\footnotesize
+\begin{longtable}{@{}llccc@{}}
+\caption{\textbf{Pathway scores are as robust as miRNAs to unseen processing batches and hospitals.} Models were trained with whole processing batches (ROSMAP) or tissue source sites (TCGA) held out and tested on the held-out ones; the loss is the AUC with random folds minus the AUC on held-out sites (positive = loss). Pathway scores lost no more than miRNAs.}\label{stab:holdout}\\
+\toprule
+\textbf{Setting} & \textbf{Features} & \textbf{AUC, random folds} & \textbf{AUC, held-out sites} & \textbf{Loss (95\% CI)} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Setting} & \textbf{Features} & \textbf{AUC, random folds} & \textbf{AUC, held-out sites} & \textbf{Loss (95\% CI)} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+ROSMAP: held-out batches (2 cohorts) & Clinical only & 0.648 & 0.644 & +0.004 ($-$0.058 to 0.067) \\
+ROSMAP: held-out batches (2 cohorts) & miRNAs (ridge) & 0.791 & 0.790 & +0.002 ($-$0.051 to 0.056) \\
+ROSMAP: held-out batches (2 cohorts) & Pathway scores (fixed configuration) & 0.807 & 0.823 & $-$0.009 ($-$0.064 to 0.047) \\
+ROSMAP: held-out batches (2 cohorts) & Pathway scores + clinical & 0.825 & 0.830 & +0.000 ($-$0.051 to 0.051) \\
+TCGA: held-out hospitals (24 cohorts) & Clinical only & 0.552 & 0.537 & +0.010 ($-$0.011 to 0.031) \\
+TCGA: held-out hospitals (24 cohorts) & miRNAs (ridge) & 0.610 & 0.595 & +0.017 ($-$0.004 to 0.039) \\
+TCGA: held-out hospitals (24 cohorts) & Pathway scores (fixed configuration) & 0.558 & 0.549 & +0.014 ($-$0.007 to 0.034) \\
+TCGA: held-out hospitals (24 cohorts) & Pathway scores + clinical & 0.599 & 0.573 & +0.018 ($-$0.003 to 0.039) \\
+\end{longtable}
+\normalsize

@@ -1,0 +1,140 @@
+\scriptsize
+\begin{longtable}{p{3.6cm}p{1.8cm}lrrlr}
+\caption{\textbf{All model comparisons, overall and by disease family.} Random-effects mean AUC difference (Paule--Mandel heterogeneity, Hartung--Knapp 95\% interval) with per-cohort influence-function standard errors; serum cancer cohorts sharing controls were treated as one cluster. AUC columns are unweighted means. Within one family the interval is computed over that family's cohorts; for the single dementia cohort it is the cohort's own 95\% confidence interval.}\label{stab:summaries}\\
+\toprule
+\textbf{Model} & \textbf{Reference} & \textbf{Cohorts} & \textbf{AUC} & \textbf{Ref. AUC} & \textbf{Difference (95\% CI)} & \textbf{Higher} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Model} & \textbf{Reference} & \textbf{Cohorts} & \textbf{AUC} & \textbf{Ref. AUC} & \textbf{Difference (95\% CI)} & \textbf{Higher} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+miRBurden ensemble & miRNA ridge & All (42) & 0.669 & 0.637 & +0.016 (+0.004 to +0.028) & 30/42 \\
+ &  & Cancer serum (12) & 0.704 & 0.682 & +0.019 (+0.003 to +0.035) & 10/12 \\
+ &  & Cancer tissue (27) & 0.638 & 0.598 & +0.022 (+0.001 to +0.043) & 19/27 \\
+ &  & AD brain (2) & 0.790 & 0.789 & +0.002 ($-$0.013 to +0.017) & 1/2 \\
+ &  & Dementia serum (1) & 0.851 & 0.862 & $-$0.011 ($-$0.022 to $-$0.001) & 0/1 \\
+miRBurden + miRNA ensemble & miRNA ridge & All (42) & 0.670 & 0.637 & +0.016 (+0.004 to +0.029) & 30/42 \\
+ &  & Cancer serum (12) & 0.704 & 0.682 & +0.020 (+0.004 to +0.036) & 10/12 \\
+ &  & Cancer tissue (27) & 0.638 & 0.598 & +0.022 (+0.001 to +0.043) & 19/27 \\
+ &  & AD brain (2) & 0.791 & 0.789 & +0.002 ($-$0.013 to +0.017) & 1/2 \\
+ &  & Dementia serum (1) & 0.858 & 0.862 & $-$0.004 ($-$0.009 to +0.002) & 0/1 \\
+miRBurden top-10 average & miRNA ridge & All (42) & 0.661 & 0.637 & +0.009 ($-$0.002 to +0.019) & 26/42 \\
+ &  & Cancer serum (12) & 0.699 & 0.682 & +0.013 ($-$0.002 to +0.027) & 8/12 \\
+ &  & Cancer tissue (27) & 0.628 & 0.598 & +0.010 ($-$0.007 to +0.028) & 16/27 \\
+ &  & AD brain (2) & 0.800 & 0.789 & +0.010 ($-$0.004 to +0.024) & 2/2 \\
+ &  & Dementia serum (1) & 0.844 & 0.862 & $-$0.018 ($-$0.031 to $-$0.005) & 0/1 \\
+miRBurden, one configuration selected & miRNA ridge & All (42) & 0.660 & 0.637 & +0.007 ($-$0.010 to +0.023) & 22/42 \\
+ &  & Cancer serum (12) & 0.694 & 0.682 & +0.003 ($-$0.008 to +0.013) & 8/12 \\
+ &  & Cancer tissue (27) & 0.627 & 0.598 & +0.013 ($-$0.016 to +0.042) & 12/27 \\
+ &  & AD brain (2) & 0.799 & 0.789 & +0.008 ($-$0.010 to +0.026) & 2/2 \\
+ &  & Dementia serum (1) & 0.835 & 0.862 & $-$0.027 ($-$0.044 to $-$0.010) & 0/1 \\
+One fixed configuration (P1) & miRNA ridge & All (42) & 0.593 & 0.637 & $-$0.043 ($-$0.067 to $-$0.020) & 13/42 \\
+ &  & Cancer serum (12) & 0.659 & 0.682 & $-$0.027 ($-$0.045 to $-$0.009) & 3/12 \\
+ &  & Cancer tissue (27) & 0.542 & 0.598 & $-$0.057 ($-$0.095 to $-$0.020) & 8/27 \\
+ &  & AD brain (2) & 0.814 & 0.789 & +0.026 (+0.006 to +0.046) & 2/2 \\
+ &  & Dementia serum (1) & 0.754 & 0.862 & $-$0.107 ($-$0.135 to $-$0.080) & 0/1 \\
+Ensemble of miRNA models & miRNA ridge & All (42) & 0.642 & 0.637 & +0.002 ($-$0.005 to +0.010) & 21/42 \\
+ &  & Cancer serum (12) & 0.694 & 0.682 & +0.010 ($-$0.008 to +0.027) & 8/12 \\
+ &  & Cancer tissue (27) & 0.598 & 0.598 & $-$0.002 ($-$0.010 to +0.006) & 11/27 \\
+ &  & AD brain (2) & 0.799 & 0.789 & +0.009 ($-$0.004 to +0.021) & 2/2 \\
+ &  & Dementia serum (1) & 0.860 & 0.862 & $-$0.002 ($-$0.003 to $-$0.000) & 0/1 \\
+miRNA model selected in training & miRNA ridge & All (42) & 0.641 & 0.637 & +0.003 ($-$0.006 to +0.011) & 20/42 \\
+ &  & Cancer serum (12) & 0.696 & 0.682 & +0.009 ($-$0.008 to +0.026) & 7/12 \\
+ &  & Cancer tissue (27) & 0.596 & 0.598 & $-$0.002 ($-$0.014 to +0.010) & 11/27 \\
+ &  & AD brain (2) & 0.800 & 0.789 & +0.008 ($-$0.004 to +0.020) & 2/2 \\
+ &  & Dementia serum (1) & 0.862 & 0.862 & -- (-- to --) & 0/1 \\
+Seed-family sums & miRNA ridge & All (42) & 0.633 & 0.637 & $-$0.002 ($-$0.005 to +0.002) & 18/42 \\
+ &  & Cancer serum (12) & 0.681 & 0.682 & $-$0.001 ($-$0.007 to +0.005) & 5/12 \\
+ &  & Cancer tissue (27) & 0.592 & 0.598 & $-$0.003 ($-$0.008 to +0.002) & 12/27 \\
+ &  & AD brain (2) & 0.796 & 0.789 & +0.005 ($-$0.011 to +0.022) & 1/2 \\
+ &  & Dementia serum (1) & 0.859 & 0.862 & $-$0.003 ($-$0.008 to +0.002) & 0/1 \\
+Principal components & miRNA ridge & All (42) & 0.632 & 0.637 & $-$0.005 ($-$0.013 to +0.003) & 23/42 \\
+ &  & Cancer serum (12) & 0.681 & 0.682 & +0.001 ($-$0.012 to +0.013) & 8/12 \\
+ &  & Cancer tissue (27) & 0.592 & 0.598 & $-$0.006 ($-$0.018 to +0.005) & 14/27 \\
+ &  & AD brain (2) & 0.788 & 0.789 & +0.001 ($-$0.015 to +0.017) & 1/2 \\
+ &  & Dementia serum (1) & 0.820 & 0.862 & $-$0.042 ($-$0.060 to $-$0.024) & 0/1 \\
+Lasso & miRNA ridge & All (42) & 0.632 & 0.637 & $-$0.012 ($-$0.027 to +0.003) & 16/42 \\
+ &  & Cancer serum (12) & 0.655 & 0.682 & $-$0.023 ($-$0.045 to $-$0.001) & 3/12 \\
+ &  & Cancer tissue (27) & 0.602 & 0.598 & $-$0.006 ($-$0.030 to +0.019) & 11/27 \\
+ &  & AD brain (2) & 0.803 & 0.789 & +0.010 ($-$0.009 to +0.029) & 2/2 \\
+ &  & Dementia serum (1) & 0.843 & 0.862 & $-$0.019 ($-$0.032 to $-$0.005) & 0/1 \\
+Ridge, unscaled log & miRNA ridge & All (42) & 0.636 & 0.637 & $-$0.005 ($-$0.014 to +0.004) & 19/42 \\
+ &  & Cancer serum (12) & 0.666 & 0.682 & $-$0.014 ($-$0.027 to $-$0.002) & 3/12 \\
+ &  & Cancer tissue (27) & 0.605 & 0.598 & +0.002 ($-$0.011 to +0.016) & 16/27 \\
+ &  & AD brain (2) & 0.778 & 0.789 & $-$0.009 ($-$0.018 to +0.000) & 0/2 \\
+ &  & Dementia serum (1) & 0.856 & 0.862 & $-$0.006 ($-$0.013 to +0.001) & 0/1 \\
+Ridge, abundance & miRNA ridge & All (42) & 0.600 & 0.637 & $-$0.033 ($-$0.058 to $-$0.008) & 13/42 \\
+ &  & Cancer serum (12) & 0.683 & 0.682 & +0.004 ($-$0.024 to +0.032) & 5/12 \\
+ &  & Cancer tissue (27) & 0.541 & 0.598 & $-$0.054 ($-$0.091 to $-$0.017) & 7/27 \\
+ &  & AD brain (2) & 0.788 & 0.789 & +0.004 ($-$0.033 to +0.041) & 1/2 \\
+ &  & Dementia serum (1) & 0.817 & 0.862 & $-$0.045 ($-$0.066 to $-$0.024) & 0/1 \\
+Best configuration (after the fact) & miRNA ridge & All (42) & 0.741 & 0.637 & +0.089 (+0.060 to +0.118) & 41/42 \\
+ &  & Cancer serum (12) & 0.741 & 0.682 & +0.052 (+0.030 to +0.075) & 12/12 \\
+ &  & Cancer tissue (27) & 0.731 & 0.598 & +0.118 (+0.075 to +0.162) & 27/27 \\
+ &  & AD brain (2) & 0.825 & 0.789 & +0.036 (+0.018 to +0.053) & 2/2 \\
+ &  & Dementia serum (1) & 0.844 & 0.862 & $-$0.018 ($-$0.035 to $-$0.000) & 0/1 \\
+miRBurden ensemble & miRNA ensemble & All (42) & 0.669 & 0.642 & +0.014 ($-$0.001 to +0.029) & 22/42 \\
+ &  & Cancer serum (12) & 0.704 & 0.694 & +0.005 ($-$0.006 to +0.016) & 7/12 \\
+ &  & Cancer tissue (27) & 0.638 & 0.598 & +0.026 ($-$0.001 to +0.053) & 15/27 \\
+ &  & AD brain (2) & 0.790 & 0.799 & $-$0.007 ($-$0.016 to +0.002) & 0/2 \\
+ &  & Dementia serum (1) & 0.851 & 0.860 & $-$0.010 ($-$0.020 to +0.000) & 0/1 \\
+miRBurden + miRNA ensemble & miRNA ensemble & All (42) & 0.670 & 0.642 & +0.014 ($-$0.001 to +0.029) & 22/42 \\
+ &  & Cancer serum (12) & 0.704 & 0.694 & +0.005 ($-$0.006 to +0.016) & 7/12 \\
+ &  & Cancer tissue (27) & 0.638 & 0.598 & +0.026 ($-$0.001 to +0.053) & 15/27 \\
+ &  & AD brain (2) & 0.791 & 0.799 & $-$0.007 ($-$0.016 to +0.002) & 0/2 \\
+ &  & Dementia serum (1) & 0.858 & 0.860 & $-$0.002 ($-$0.007 to +0.003) & 0/1 \\
+miRBurden top-10 average & miRNA ensemble & All (42) & 0.661 & 0.642 & +0.006 ($-$0.007 to +0.019) & 22/42 \\
+ &  & Cancer serum (12) & 0.699 & 0.694 & $-$0.002 ($-$0.013 to +0.008) & 6/12 \\
+ &  & Cancer tissue (27) & 0.628 & 0.598 & +0.016 ($-$0.008 to +0.039) & 15/27 \\
+ &  & AD brain (2) & 0.800 & 0.799 & $-$0.001 ($-$0.009 to +0.008) & 1/2 \\
+ &  & Dementia serum (1) & 0.844 & 0.860 & $-$0.016 ($-$0.029 to $-$0.003) & 0/1 \\
+miRBurden, one configuration selected & miRNA ensemble & All (42) & 0.660 & 0.642 & +0.005 ($-$0.016 to +0.025) & 16/42 \\
+ &  & Cancer serum (12) & 0.694 & 0.694 & $-$0.005 ($-$0.023 to +0.013) & 5/12 \\
+ &  & Cancer tissue (27) & 0.627 & 0.598 & +0.016 ($-$0.020 to +0.052) & 10/27 \\
+ &  & AD brain (2) & 0.799 & 0.799 & $-$0.003 ($-$0.027 to +0.021) & 1/2 \\
+ &  & Dementia serum (1) & 0.835 & 0.860 & $-$0.026 ($-$0.042 to $-$0.009) & 0/1 \\
+One fixed configuration (P1) & miRNA ensemble & All (42) & 0.593 & 0.642 & $-$0.045 ($-$0.066 to $-$0.024) & 10/42 \\
+ &  & Cancer serum (12) & 0.659 & 0.694 & $-$0.040 ($-$0.060 to $-$0.020) & 2/12 \\
+ &  & Cancer tissue (27) & 0.542 & 0.598 & $-$0.053 ($-$0.087 to $-$0.020) & 6/27 \\
+ &  & AD brain (2) & 0.814 & 0.799 & +0.013 (+0.001 to +0.025) & 2/2 \\
+ &  & Dementia serum (1) & 0.754 & 0.860 & $-$0.106 ($-$0.133 to $-$0.079) & 0/1 \\
+miRNA model selected in training & miRNA ensemble & All (42) & 0.641 & 0.642 & +0.001 ($-$0.002 to +0.005) & 26/42 \\
+ &  & Cancer serum (12) & 0.696 & 0.694 & +0.000 ($-$0.007 to +0.007) & 7/12 \\
+ &  & Cancer tissue (27) & 0.596 & 0.598 & +0.002 ($-$0.004 to +0.007) & 17/27 \\
+ &  & AD brain (2) & 0.800 & 0.799 & +0.003 ($-$0.003 to +0.008) & 1/2 \\
+ &  & Dementia serum (1) & 0.862 & 0.860 & +0.002 (+0.000 to +0.003) & 1/1 \\
+Seed-family sums & miRNA ensemble & All (42) & 0.633 & 0.642 & $-$0.005 ($-$0.012 to +0.003) & 17/42 \\
+ &  & Cancer serum (12) & 0.681 & 0.694 & $-$0.011 ($-$0.028 to +0.007) & 3/12 \\
+ &  & Cancer tissue (27) & 0.592 & 0.598 & $-$0.002 ($-$0.012 to +0.007) & 13/27 \\
+ &  & AD brain (2) & 0.796 & 0.799 & $-$0.002 ($-$0.029 to +0.024) & 1/2 \\
+ &  & Dementia serum (1) & 0.859 & 0.860 & $-$0.001 ($-$0.006 to +0.003) & 0/1 \\
+Principal components & miRNA ensemble & All (42) & 0.632 & 0.642 & $-$0.008 ($-$0.015 to $-$0.000) & 18/42 \\
+ &  & Cancer serum (12) & 0.681 & 0.694 & $-$0.010 ($-$0.025 to +0.006) & 4/12 \\
+ &  & Cancer tissue (27) & 0.592 & 0.598 & $-$0.005 ($-$0.014 to +0.005) & 14/27 \\
+ &  & AD brain (2) & 0.788 & 0.799 & $-$0.011 ($-$0.027 to +0.005) & 0/2 \\
+ &  & Dementia serum (1) & 0.820 & 0.860 & $-$0.041 ($-$0.058 to $-$0.023) & 0/1 \\
+Lasso & miRNA ensemble & All (42) & 0.632 & 0.642 & $-$0.017 ($-$0.034 to +0.001) & 16/42 \\
+ &  & Cancer serum (12) & 0.655 & 0.694 & $-$0.035 ($-$0.056 to $-$0.015) & 2/12 \\
+ &  & Cancer tissue (27) & 0.602 & 0.598 & $-$0.005 ($-$0.032 to +0.023) & 13/27 \\
+ &  & AD brain (2) & 0.803 & 0.799 & +0.001 ($-$0.028 to +0.031) & 1/2 \\
+ &  & Dementia serum (1) & 0.843 & 0.860 & $-$0.017 ($-$0.031 to $-$0.004) & 0/1 \\
+Ridge, unscaled log & miRNA ensemble & All (42) & 0.636 & 0.642 & $-$0.006 ($-$0.017 to +0.005) & 19/42 \\
+ &  & Cancer serum (12) & 0.666 & 0.694 & $-$0.026 ($-$0.052 to +0.001) & 3/12 \\
+ &  & Cancer tissue (27) & 0.605 & 0.598 & +0.004 ($-$0.007 to +0.015) & 16/27 \\
+ &  & AD brain (2) & 0.778 & 0.799 & $-$0.021 ($-$0.036 to $-$0.005) & 0/2 \\
+ &  & Dementia serum (1) & 0.856 & 0.860 & $-$0.004 ($-$0.011 to +0.003) & 0/1 \\
+Ridge, abundance & miRNA ensemble & All (42) & 0.600 & 0.642 & $-$0.032 ($-$0.052 to $-$0.013) & 11/42 \\
+ &  & Cancer serum (12) & 0.683 & 0.694 & $-$0.005 ($-$0.018 to +0.008) & 5/12 \\
+ &  & Cancer tissue (27) & 0.541 & 0.598 & $-$0.049 ($-$0.081 to $-$0.018) & 5/27 \\
+ &  & AD brain (2) & 0.788 & 0.799 & $-$0.006 ($-$0.032 to +0.020) & 1/2 \\
+ &  & Dementia serum (1) & 0.817 & 0.860 & $-$0.044 ($-$0.064 to $-$0.023) & 0/1 \\
+Best configuration (after the fact) & miRNA ensemble & All (42) & 0.741 & 0.642 & +0.086 (+0.055 to +0.117) & 39/42 \\
+ &  & Cancer serum (12) & 0.741 & 0.694 & +0.038 (+0.015 to +0.062) & 10/12 \\
+ &  & Cancer tissue (27) & 0.731 & 0.598 & +0.119 (+0.073 to +0.165) & 27/27 \\
+ &  & AD brain (2) & 0.825 & 0.799 & +0.024 (+0.010 to +0.037) & 2/2 \\
+ &  & Dementia serum (1) & 0.844 & 0.860 & $-$0.016 ($-$0.033 to +0.001) & 0/1 \\
+\end{longtable}
+\normalsize

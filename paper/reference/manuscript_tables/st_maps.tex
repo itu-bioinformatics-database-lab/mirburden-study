@@ -1,0 +1,31 @@
+\scriptsize
+\begin{longtable}{lp{5cm}rrr}
+\caption{\textbf{The 15 miRNA--target maps.} Pairs: miRNA--gene pairs after harmonization; miRNAs: miRNAs of the analysed cohorts with at least one target; Median targets: median number of target genes per miRNA. The maps range from a few thousand pairs supported by low-throughput experiments to millions of pairs from CLIP or prediction.}\label{stab:maps}\\
+\toprule
+\textbf{Target map} & \textbf{Evidence} & \textbf{Pairs} & \textbf{miRNAs} & \textbf{Median targets} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Target map} & \textbf{Evidence} & \textbf{Pairs} & \textbf{miRNAs} & \textbf{Median targets} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Consensus (miRTarBase and TarBase) & Pairs in both miRTarBase and TarBase & 323,256 & 698 & 82 \\
+miRTarBase current, strong evidence & Reporter assay, western blot or qPCR & 9,659 & 689 & 3 \\
+TarBase v9, all & All supported pairs & 1,004,045 & 760 & 296 \\
+TargetScan 8 (predicted) & Conserved seed matches (prediction) & 86,112 & 271 & 243 \\
+miRTarBase current, all & All experimental methods & 4,385,872 & 1,437 & 3138 \\
+miRTarBase v10, strong evidence & Reporter assay, western blot or qPCR & 9,047 & 640 & 4 \\
+miRTarBase v10, all & All experimental methods & 1,197,756 & 1,436 & 768 \\
+Reporter assay only & Luciferase reporter assay & 7,703 & 635 & 3 \\
+Western blot only & Western blot & 6,448 & 626 & 3 \\
+qPCR only & qPCR & 7,391 & 649 & 3 \\
+CLIP only & CLIP-based methods & 4,296,209 & 1,437 & 3070 \\
+Expression profiling only & Expression profiling (microarray, sequencing) & 2,697,155 & 1,397 & 1867 \\
+TarBase v9, low-throughput & Low-throughput experiments & 2,584 & 266 & 5 \\
+TarBase v9, high confidence & High-confidence pairs & 952,869 & 751 & 297 \\
+TarBase v9, neural & Neural cells and tissues & 446,475 & 559 & 235 \\
+\end{longtable}
+\vspace{-6pt}{\scriptsize miRTarBase current and v10: two releases of miRTarBase; single-method maps keep miRTarBase pairs supported by that method. Identical maps were removed before analysis.}
+\normalsize

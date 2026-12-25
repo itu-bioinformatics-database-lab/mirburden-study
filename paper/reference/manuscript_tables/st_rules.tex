@@ -1,0 +1,21 @@
+\begin{table}[h!]
+\centering
+\caption{\textbf{Design rules for person-level miRNA pathway scores.} Mean change in out-of-fold AUC when only the named choice changes (95\% $t$ interval over the cohorts compared), and the number of cohorts in which the change helped. Full results are in Supplementary Table~S8; related to Figure~5 of the main text.}
+\label{stab:rules}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}X r r}
+\toprule
+\textbf{Rule} & \textbf{Comparison} & \textbf{AUC change} & \textbf{Cohorts} \\
+\midrule
+Prefer Gene Ontology gene sets & GO biological process vs KEGG & $+0.012$ (0.008 to 0.016) & 34/42 \\
+ & GO molecular function vs KEGG & $+0.007$ (0.004 to 0.010) & 31/42 \\
+Avoid metabolic reconstructions & Recon3D vs KEGG & $-0.020$ ($-0.026$ to $-0.014$) & 7/42 \\
+ & Human-GEM vs KEGG & $-0.016$ ($-0.021$ to $-0.012$) & 6/42 \\
+Match the scoring rule to the platform & LOGSUM vs SUM, tumour sequencing & $+0.027$ (0.008 to 0.046) & 20/27 \\
+ & ZSUM vs SUM, serum microarray & $-0.048$ ($-0.069$ to $-0.027$) & 1/12 \\
+Avoid curated disease-gene weights & Disease-gene prior vs uniform & $-0.011$ ($-0.015$ to $-0.007$) & 10/42 \\
+Use disease-cell CRISPR screens & Oxidative-stress survival vs uniform (AD, dementia) & $+0.005$ (0.001 to 0.008) & 3/3 \\
+Target map is not critical & 13 of 14 maps vs consensus & within $\pm$0.005 & -- \\
+\bottomrule
+\end{tabularx}
+\end{table}

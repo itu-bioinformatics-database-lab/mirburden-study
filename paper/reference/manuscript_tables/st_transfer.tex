@@ -1,0 +1,22 @@
+\scriptsize
+\begin{longtable}{@{}ll>{\raggedright\arraybackslash}p{4.4cm}ccccc@{}}
+\caption{\textbf{The best formula of a cohort, applied unchanged to cohorts it has never seen.} For each AD or dementia cohort, the miRBurden best formula (the configuration with the highest out-of-fold AUC in that cohort; Supplementary Table~S18) was applied without any change to the other two cohorts, whose people, platforms or tissues differ. AUC: out-of-fold AUC of that formula in the new cohort, \textbf{bold} where it exceeded miRNA ridge of the new cohort; rank: position of the transferred formula among all configurations of the new cohort. Formulas transferred between the brain cohorts and from dementia serum to brain ranked among the top 5--38\% of the new cohort's configurations and beat miRNA ridge in three of four transfers into a brain cohort. The last row applies the best formula of each TCGA tumour type to every other tumour type (different diseases): mean AUC difference from miRNA ridge of the new tumour type and share of pairs above it. Formula abbreviations as in Supplementary Table~S18.}\label{stab:transfer}\\
+\toprule
+\textbf{Formula found in} & \textbf{Applied to} & \textbf{Formula} & \textbf{AUC} & \textbf{miRNA ridge} & \textbf{miRBurden ensemble} & \textbf{Rank among configurations} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Formula found in} & \textbf{Applied to} & \textbf{Formula} & \textbf{AUC} & \textbf{miRNA ridge} & \textbf{miRBurden ensemble} & \textbf{Rank among configurations} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+ROSMAP NanoString & ROSMAP sequencing & TarBase, $\alpha$=1, KEGG, CRISPR, LOGSUM & \textbf{0.768} & 0.760 & 0.754 & top 5\% \\
+ROSMAP NanoString & Dementia serum & TarBase, $\alpha$=1, KEGG, CRISPR, LOGSUM & 0.787 & 0.862 & 0.851 & top 20\% \\
+ROSMAP sequencing & ROSMAP NanoString & Reporter, $\alpha$=0.5, GO MF, CRISPRbrain lys.+ox., PLAGE & 0.806 & 0.819 & 0.827 & top 38\% \\
+ROSMAP sequencing & Dementia serum & Reporter, $\alpha$=0.5, GO MF, CRISPRbrain lys.+ox., PLAGE & 0.785 & 0.862 & 0.851 & top 21\% \\
+Dementia serum & ROSMAP NanoString & Expression, $\alpha$=1, GO BP, CRISPRbrain ox., LOGSUM & \textbf{0.839} & 0.819 & 0.827 & top 6\% \\
+Dementia serum & ROSMAP sequencing & Expression, $\alpha$=1, GO BP, CRISPRbrain ox., LOGSUM & \textbf{0.768} & 0.760 & 0.754 & top 5\% \\
+Each TCGA tumour type & Each other tumour type & 696 pairs & $-$0.027 vs ridge &  &  & 27\% above ridge \\
+\end{longtable}
+\normalsize
